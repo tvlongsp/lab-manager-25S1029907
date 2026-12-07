@@ -12,7 +12,12 @@ def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
 
 
 def xem_dang_muon():
-    pass
+    dem = 0
+    for tb in thiet_bi:
+        if tb["nguoi_muon"] is not None:
+            print(tb["ma"], tb["ten"], tb["nguoi_muon"], tb["so_ngay"])
+            dem += 1
+    return dem
 
 
 def tra_thiet_bi(ma_tb, so_ngay_giu):
