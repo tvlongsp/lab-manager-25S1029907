@@ -9,7 +9,7 @@ thiet_bi = [
 
 def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
     for tb in thiet_bi:
-        if tb["ma"] == ma_tb:
+        if tb["ma"] == ma_tb and tb["nguoi_muon"] is None:
             tb["nguoi_muon"] = ma_sv
             tb["so_ngay"] = so_ngay
             return True
