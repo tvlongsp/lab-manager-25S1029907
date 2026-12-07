@@ -26,7 +26,11 @@ def xem_dang_muon():
 
 
 def tra_thiet_bi(ma_tb, so_ngay_giu):
-    pass
+    for tb in thiet_bi:
+        if tb["ma"] == ma_tb and tb["nguoi_muon"] is not None:
+            so_ngay_tre = max(0, so_ngay_giu - tb["so_ngay"])
+            return so_ngay_tre * MUC_PHAT
+    return -1
 
 
 if __name__ == "__main__":
